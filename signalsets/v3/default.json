@@ -568,6 +568,10 @@
   "signals": [
     {"id": "MONDEO_TURBO_BOOST", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Turbo boost", "suggestedMetric": "absoluteBoostPressure"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "09E2"}, "freq": 30,
+  "signals": [
+    {"id": "MONDEO_2209E2_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Raw reply 2209E2, bytes 1–2"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1126"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "MONDEO_ERT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "seconds" }, "name": "Engine run time"}
